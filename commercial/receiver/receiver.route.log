@@ -1,0 +1,14 @@
+2026-12-21 16:08:23.425 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-12-21 16:08:23.533 [main] INFO  Settings were loaded from freerouting.json
+2026-12-21 16:08:26.078 [main] INFO  Opening 'C:\Users\Administrator\AppData\Local\Temp\fr-route\receiver.dsn'...
+2026-12-21 16:08:27.632 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.6.0
+2026-12-21 16:08:49.669 [Thread-23] INFO  Starting auto-routing...
+2026-12-21 16:09:12.280 [Thread-23] WARN  CalcFromSide: start corner was not found
+2026-12-21 16:09:12.667 [Thread-23] WARN  CalcFromSide: start corner was not found
+2026-12-21 16:09:13.040 [Thread-23] WARN  CalcFromSide: start corner was not found
+2026-12-21 16:09:13.145 [Thread-23] WARN  CalcFromSide: start corner was not found
+2026-12-21 16:10:25.176 [Thread-23] WARN  There were only 15.70 changes in the last 20 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-12-21 16:10:26.556 [Thread-23] INFO  Auto-routing was completed in 1 minute(s) 36.89 seconds.
+2026-12-21 16:10:26.663 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-12-21 16:10:43.936 [Thread-23] INFO  Route optimization was completed in 17.27 seconds.
+2026-12-21 16:10:43.958 [Thread-23] INFO  Saving 'C:\Users\Administrator\AppData\Local\Temp\fr-route\receiver.ses'...

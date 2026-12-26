@@ -1,0 +1,37 @@
+** Drc report for emitter.kicad_pcb **
+** Created on 2026-12-19T18:28:53 **
+** Report includes: Warnings **
+
+** Found 5 DRC violations **
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(0.0000 mm, 98.0000 mm): Segment on Edge.Cuts
+    @(6.0000 mm, 2.2000 mm): PCB text 'FRONT / UWB' on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(98.0000 mm, 98.0000 mm): Segment on Edge.Cuts
+    @(6.0000 mm, 95.6000 mm): PCB text 'SHKJ EMITTER' on F.Silkscreen
+[lib_footprint_mismatch]: 封装 'ESP32-S3-WROOM-1' 与库 'RF_Module' 中的副本不匹配
+    Local override; warning
+    @(72.0000 mm, 30.2000 mm): Footprint U5
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(6.0000 mm, 2.2000 mm): PCB text 'FRONT / UWB' on F.Silkscreen
+    @(9.2500 mm, 1.6500 mm): Segment of U4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(9.2500 mm, 1.6500 mm): Segment of U4 on F.Silkscreen
+    @(6.0000 mm, 2.2000 mm): PCB text 'FRONT / UWB' on F.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

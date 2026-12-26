@@ -1,0 +1,23 @@
+# KiCad / editor locks
+*.lck
+*~
+*.mcp-tmp
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local autoroute toolchain bundles (re-download on this machine)
+commercial/tools/autoroute/jdk-*/
+commercial/tools/autoroute/jre*.zip
+commercial/tools/autoroute/freerouting.jar
+commercial/tools/autoroute/freerouting-1.9.0.jar
+commercial/tools/autoroute/freerouting-2.2.4.jar
+
+# Archive duplicates of existing source trees
+commercial/cad.rar
+*.blend1

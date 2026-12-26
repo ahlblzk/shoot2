@@ -1,0 +1,103 @@
+** Drc report for base.kicad_pcb **
+** Created on 2026-12-19T17:24:34 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 7 DRC violations **
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(53.8106 mm, 29.0057 mm): Reference field of C54
+    @(61.7500 mm, 28.4000 mm): Segment of L5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(59.3203 mm, 28.5921 mm): Reference field of C53
+    @(61.7500 mm, 28.4000 mm): Segment of L5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(40.0000 mm, 23.5000 mm): Reference field of D1
+    @(40.9100 mm, 23.5600 mm): Segment of U5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: <电路板配置> 中的 "丝印" 约束; warning
+    @(38.2206 mm, 19.5637 mm): Segment of C1 on F.Silkscreen
+    @(40.0000 mm, 19.6000 mm): Reference field of U5
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(40.0000 mm, 19.6000 mm): Reference field of U5
+    @(40.4069 mm, 18.6537 mm): Pad 2 [GND] of C1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(40.0000 mm, 23.5000 mm): Reference field of D1
+    @(38.8625 mm, 22.9500 mm): Pad 3 [+12V] of U5 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(40.0000 mm, 23.5000 mm): Reference field of D1
+    @(41.1375 mm, 22.9500 mm): Pad 4 [GND] of U5 on F.Cu
+
+** Found 0 unconnected pads **
+
+** Found 19 Footprint errors **
+[footprint_symbol_mismatch]: C_1206_3216Metric 与符号 (Capacitor_SMD:C_1206_3216Metric) 指定的封装不匹配
+    Local override; warning
+    @(38.9319 mm, 18.6537 mm): Footprint C1
+[footprint_symbol_mismatch]: C_0805_2012Metric 与符号 (Capacitor_SMD:C_0805_2012Metric) 指定的封装不匹配
+    Local override; warning
+    @(44.8000 mm, 22.0000 mm): Footprint C51
+[footprint_symbol_mismatch]: C_1206_3216Metric 与符号 (Capacitor_SMD:C_1206_3216Metric) 指定的封装不匹配
+    Local override; warning
+    @(38.9319 mm, 18.6537 mm): Footprint C1
+[footprint_symbol_mismatch]: C_1206_3216Metric 与符号 (Capacitor_SMD:C_1206_3216Metric) 指定的封装不匹配
+    Local override; warning
+    @(38.9319 mm, 18.6537 mm): Footprint C1
+[footprint_symbol_mismatch]: C_1206_3216Metric 与符号 (Capacitor_SMD:C_1206_3216Metric) 指定的封装不匹配
+    Local override; warning
+    @(38.9319 mm, 18.6537 mm): Footprint C1
+[footprint_symbol_mismatch]: D_SMA 与符号 (Diode_SMD:D_SMA) 指定的封装不匹配
+    Local override; warning
+    @(40.0000 mm, 26.0000 mm): Footprint D1
+[footprint_symbol_mismatch]: LED_0805_2012Metric 与符号 (LED_SMD:LED_0805_2012Metric) 指定的封装不匹配
+    Local override; warning
+    @(70.0000 mm, 46.0000 mm): Footprint D2
+[footprint_symbol_mismatch]: Fuse_1206_3216Metric 与符号 (Fuse:Fuse_1206_3216Metric) 指定的封装不匹配
+    Local override; warning
+    @(20.9333 mm, 27.3333 mm): Footprint F1
+[footprint_symbol_mismatch]: BarrelJack_Horizontal 与符号 (Connector_BarrelJack:BarrelJack_Horizontal) 指定的封装不匹配
+    Local override; warning
+    @(14.8000 mm, 16.0000 mm): Footprint J1
+[footprint_symbol_mismatch]: PinHeader_1x02_P2.54mm_Vertical 与符号 (Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical) 指定的封装不匹配
+    Local override; warning
+    @(8.0000 mm, 40.0000 mm): Footprint J2
+[footprint_symbol_mismatch]: PinHeader_1x04_P2.54mm_Vertical 与符号 (Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical) 指定的封装不匹配
+    Local override; warning
+    @(76.0000 mm, 28.0000 mm): Footprint J3
+[footprint_symbol_mismatch]: L_Bourns_SRR1260 与符号 (Inductor_SMD:L_Bourns_SRR1260) 指定的封装不匹配
+    Local override; warning
+    @(56.0000 mm, 22.0000 mm): Footprint L5
+[footprint_symbol_mismatch]: R_0805_2012Metric 与符号 (Resistor_SMD:R_0805_2012Metric) 指定的封装不匹配
+    Local override; warning
+    @(46.9343 mm, 29.5657 mm): Footprint R2
+[footprint_symbol_mismatch]: R_0805_2012Metric 与符号 (Resistor_SMD:R_0805_2012Metric) 指定的封装不匹配
+    Local override; warning
+    @(46.9343 mm, 29.5657 mm): Footprint R2
+[footprint_symbol_mismatch]: TSOT-23-6 与符号 (Package_TO_SOT_SMD:TSOT-23-6) 指定的封装不匹配
+    Local override; warning
+    @(40.0000 mm, 22.0000 mm): Footprint U5
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(40.0000 mm, 51.5000 mm): Footprint H3
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(40.0000 mm, 51.5000 mm): Footprint H3
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(40.0000 mm, 51.5000 mm): Footprint H3
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(40.0000 mm, 51.5000 mm): Footprint H3
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

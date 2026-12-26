@@ -1,0 +1,90 @@
+** Drc report for emitter.kicad_pcb **
+** Created on 2026-12-21T17:44:48 **
+** Report includes: Errors **
+
+** Found 9 DRC violations **
+[copper_edge_clearance]: 电路板边缘间距违规 (<电路板配置> 中的 "板边" 约束 间距 0.5000 mm; 实际 0.4143 mm)
+    Rule: <电路板配置> 中的 "板边" 约束; error
+    @(93.0000 mm, 34.0000 mm): Segment on Edge.Cuts
+    @(49.1746 mm, 33.4857 mm): Track [UWB_SCK] on F.Cu, length 27.5652 mm
+[copper_edge_clearance]: 电路板边缘间距违规 (<电路板配置> 中的 "板边" 约束 间距 0.5000 mm; 实际 0.4143 mm)
+    Rule: <电路板配置> 中的 "板边" 约束; error
+    @(93.0000 mm, 34.0000 mm): Segment on Edge.Cuts
+    @(76.7398 mm, 33.4857 mm): Track [UWB_SCK] on F.Cu, length 1.4977 mm
+[copper_edge_clearance]: 电路板边缘间距违规 (<电路板配置> 中的 "板边" 约束 间距 0.5000 mm; 实际 0.2143 mm)
+    Rule: <电路板配置> 中的 "板边" 约束; error
+    @(93.0000 mm, 34.0000 mm): Segment on Edge.Cuts
+    @(49.1746 mm, 33.4857 mm): Via [UWB_SCK] on F.Cu - B.Cu
+[copper_edge_clearance]: 电路板边缘间距违规 (<电路板配置> 中的 "板边" 约束 间距 0.5000 mm; 实际 0.4143 mm)
+    Rule: <电路板配置> 中的 "板边" 约束; error
+    @(93.0000 mm, 34.0000 mm): Segment on Edge.Cuts
+    @(49.1746 mm, 33.4857 mm): Track [UWB_SCK] on B.Cu, length 11.8613 mm
+[copper_edge_clearance]: 电路板边缘间距违规 (<电路板配置> 中的 "板边" 约束 间距 0.5000 mm; 实际 0.4143 mm)
+    Rule: <电路板配置> 中的 "板边" 约束; error
+    @(93.0000 mm, 34.0000 mm): Segment on Edge.Cuts
+    @(37.3133 mm, 33.4857 mm): Track [UWB_SCK] on B.Cu, length 14.0724 mm
+[copper_edge_clearance]: 电路板边缘间距违规 (<电路板配置> 中的 "板边" 约束 间距 0.5000 mm; 实际 0.4439 mm)
+    Rule: <电路板配置> 中的 "板边" 约束; error
+    @(93.0000 mm, 34.0000 mm): Segment on Edge.Cuts
+    @(31.7361 mm, 33.4561 mm): Track [AUDIO_VREF] on F.Cu, length 1.4299 mm
+[copper_edge_clearance]: 电路板边缘间距违规 (<电路板配置> 中的 "板边" 约束 间距 0.5000 mm; 实际 0.4439 mm)
+    Rule: <电路板配置> 中的 "板边" 约束; error
+    @(93.0000 mm, 34.0000 mm): Segment on Edge.Cuts
+    @(49.4095 mm, 32.4000 mm): Track [AUDIO_VREF] on F.Cu, length 1.4936 mm
+[copper_edge_clearance]: 电路板边缘间距违规 (<电路板配置> 中的 "板边" 约束 间距 0.5000 mm; 实际 0.4439 mm)
+    Rule: <电路板配置> 中的 "板边" 约束; error
+    @(93.0000 mm, 34.0000 mm): Segment on Edge.Cuts
+    @(48.3534 mm, 33.4561 mm): Track [AUDIO_VREF] on F.Cu, length 16.6173 mm
+[copper_edge_clearance]: 电路板边缘间距违规 (<电路板配置> 中的 "板边" 约束 间距 0.5000 mm; 实际 0.2965 mm)
+    Rule: <电路板配置> 中的 "板边" 约束; error
+    @(94.5000 mm, 1.5000 mm): Arc on Edge.Cuts
+    @(95.0586 mm, 5.6194 mm): Track [LASER_PG] on B.Cu, length 5.4204 mm
+
+** Found 9 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(25.2625 mm, 25.5500 mm): Pad 2 [TRIG_HALL] of U6 on F.Cu
+    @(77.4500 mm, 3.5625 mm): Pad 1 [TRIG_HALL] of R37 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(42.1000 mm, 27.8500 mm): Track [TRIG_ADC] on F.Cu, length 2.8098 mm
+    @(77.4500 mm, 1.7375 mm): Pad 2 [TRIG_ADC] of R37 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(35.3625 mm, 17.4500 mm): Track [LASER_PWM] on F.Cu, length 0.0440 mm
+    @(22.9000 mm, 17.1875 mm): Pad 1 [LASER_PWM] of Q5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(15.9500 mm, 24.9550 mm): Pad B6 [USB_DP] of J1 on F.Cu
+    @(35.3625 mm, 15.4500 mm): Pad 34 [USB_DP] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(15.4500 mm, 24.1536 mm): Track [USB_DM] on F.Cu, length 0.3322 mm
+    @(35.3625 mm, 15.9500 mm): Pad 33 [USB_DM] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(29.4500 mm, 21.3625 mm): Pad 15 [UWB_MOSI] of U1 on F.Cu
+    @(75.0000 mm, 30.9000 mm): Pad 18 [UWB_MOSI] of U4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(10.4181 mm, 19.2319 mm): Track [PACK_NTC] on B.Cu, length 1.4593 mm
+    @(30.9500 mm, 21.3625 mm): Pad 18 [PACK_NTC] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(86.2875 mm, 14.2000 mm): Pad 1 [LASER_PG] of R42 on B.Cu
+    @(92.5375 mm, 11.2000 mm): Track [LASER_PG] on B.Cu, length 3.3913 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(32.9500 mm, 21.3625 mm): Pad 22 [LASER_SAFE] of U1 on F.Cu
+    @(93.4500 mm, 11.1625 mm): Pad 1 [LASER_SAFE] of R33 on F.Cu
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

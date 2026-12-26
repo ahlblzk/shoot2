@@ -1,0 +1,40 @@
+2026-12-19 17:56:58.886 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-12-19 17:57:06.226 [main] INFO  Opening 'C:\pcbwork\emitter.dsn'...
+2026-12-19 17:57:08.215 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.6.0
+2026-12-19 17:57:08.953 [main] WARN  Non-ansi character 'Âç' found at position 8 just after ''.
+2026-12-19 17:57:08.956 [main] WARN  Non-ansi character 'ÅÁ' found at position 9 just after ''.
+2026-12-19 17:57:08.959 [main] WARN  Non-ansi character 'éØ' found at position 10 just after ''.
+2026-12-19 17:57:08.959 [main] WARN  Non-ansi character 'Áß' found at position 11 just after ''.
+2026-12-19 17:57:08.962 [main] WARN  Non-ansi character 'ëÊ' found at position 12 just after ''.
+2026-12-19 17:57:08.963 [main] WARN  Non-ansi character 'äÄ' found at position 13 just after ''.
+2026-12-19 17:57:08.963 [main] WARN  Non-ansi character 'Âç' found at position 15 just after ''.
+2026-12-19 17:57:08.964 [main] WARN  Non-ansi character 'ÅÁ' found at position 16 just after ''.
+2026-12-19 17:57:08.964 [main] WARN  Non-ansi character 'éØ' found at position 17 just after ''.
+2026-12-19 17:57:08.964 [main] WARN  Non-ansi character 'Áß' found at position 18 just after ''.
+2026-12-19 17:57:08.965 [main] WARN  Non-ansi character 'ëÊ' found at position 19 just after ''.
+2026-12-19 17:57:08.965 [main] WARN  Non-ansi character 'äÄ' found at position 20 just after ''.
+2026-12-19 17:57:35.721 [Thread-23] INFO  Starting auto-routing...
+2026-12-19 18:00:07.198 [Thread-23] WARN  There were only 16.20 changes in the last 20 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-12-19 18:00:08.354 [Thread-23] INFO  Auto-routing was completed in 2 minute(s) 32.63 seconds.
+2026-12-19 18:00:08.466 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-12-19 18:00:30.383 [Thread-23] INFO  Route optimization was completed in 21.92 seconds.
+2026-12-19 18:00:30.406 [Thread-23] INFO  Saving 'C:\pcbwork\emitter.ses'...
+2026-12-19 18:01:34.716 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-12-19 18:01:35.440 [main] INFO  Settings were loaded from freerouting.json
+2026-12-19 18:01:43.656 [main] INFO  Opening 'C:\pcbwork\receiver.dsn'...
+2026-12-19 18:01:45.726 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.6.0
+2026-12-19 18:02:12.891 [Thread-23] INFO  Starting auto-routing...
+2026-12-19 18:03:37.268 [Thread-23] WARN  There were only 17.75 changes in the last 20 passes, so it's very likely that autorouter can't improve the result much further. It is recommended to stop it and finish the board manually.
+2026-12-19 18:04:09.939 [Thread-23] INFO  Auto-routing was completed in 1 minute(s) 57.04 seconds.
+2026-12-19 18:04:10.048 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-12-19 18:04:22.494 [Thread-23] INFO  Route optimization was completed in 12.44 seconds.
+2026-12-19 18:04:22.509 [Thread-23] INFO  Saving 'C:\pcbwork\receiver.ses'...
+2026-12-19 18:06:15.038 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-12-19 18:06:16.278 [main] INFO  Settings were loaded from freerouting.json
+2026-12-19 18:06:23.085 [main] INFO  Opening 'C:\pcbwork\receiver2.dsn'...
+2026-12-19 18:06:25.044 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.6.0
+2026-12-19 18:06:40.550 [Thread-23] INFO  Starting auto-routing...
+2026-12-19 18:06:45.420 [Thread-23] INFO  Auto-routing was completed in 4.86 seconds.
+2026-12-19 18:06:45.546 [Thread-23] INFO  Starting route optimization on 1 thread...
+2026-12-19 18:06:45.571 [Thread-23] INFO  Route optimization was completed in 0.02 seconds.
+2026-12-19 18:06:45.892 [Thread-23] INFO  Saving 'C:\pcbwork\receiver2.ses'...
