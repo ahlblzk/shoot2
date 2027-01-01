@@ -1,0 +1,13 @@
+{
+  "board": "/Users/lzk/Documents/Liqingkeji/shoot2/simple-pcb-demo/simple-pcb-demo.kicad_pcb",
+  "timestamp": "2026-12-30T16:59:12",
+  "total_violations": 0,
+  "violation_counts": {},
+  "severity_counts": {
+    "error": 0,
+    "warning": 0,
+    "info": 0
+  },
+  "category_counts": {},
+  "violations": []
+}
