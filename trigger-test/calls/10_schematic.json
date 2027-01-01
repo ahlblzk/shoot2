@@ -1,0 +1,602 @@
+[
+  {
+    "name": "batch_add_components",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "components": [
+        {
+          "symbol": "Connector_Generic:Conn_01x20",
+          "reference": "J1",
+          "value": "BP_LEFT",
+          "footprint": "Connector_PinSocket_2.54mm:PinSocket_1x20_P2.54mm_Vertical",
+          "position": {
+            "x": 40,
+            "y": 80
+          }
+        },
+        {
+          "symbol": "Connector_Generic:Conn_01x20",
+          "reference": "J2",
+          "value": "BP_RIGHT",
+          "footprint": "Connector_PinSocket_2.54mm:PinSocket_1x20_P2.54mm_Vertical",
+          "position": {
+            "x": 70,
+            "y": 80
+          }
+        },
+        {
+          "symbol": "Sensor_Magnetic:DRV5055A2xDBZxQ1",
+          "reference": "U1",
+          "value": "DRV5055A2",
+          "footprint": "Package_TO_SOT_SMD:SOT-23",
+          "position": {
+            "x": 140,
+            "y": 40
+          }
+        },
+        {
+          "symbol": "Analog_ADC:HX711",
+          "reference": "U2",
+          "value": "HX711",
+          "footprint": "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm",
+          "position": {
+            "x": 200,
+            "y": 90
+          }
+        },
+        {
+          "symbol": "Connector_Generic:Conn_01x03",
+          "reference": "J3",
+          "value": "HALL_EXT",
+          "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+          "position": {
+            "x": 140,
+            "y": 70
+          }
+        },
+        {
+          "symbol": "Connector_Generic:Conn_01x04",
+          "reference": "J4",
+          "value": "LOADCELL",
+          "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+          "position": {
+            "x": 250,
+            "y": 90
+          }
+        },
+        {
+          "symbol": "Connector_Generic:Conn_01x08",
+          "reference": "J5",
+          "value": "LOG",
+          "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical",
+          "position": {
+            "x": 40,
+            "y": 150
+          }
+        },
+        {
+          "symbol": "Jumper:Jumper_3_Open",
+          "reference": "JP1",
+          "value": "HALL_SEL",
+          "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+          "position": {
+            "x": 165,
+            "y": 55
+          }
+        },
+        {
+          "symbol": "Device:R",
+          "reference": "R1",
+          "value": "1k",
+          "footprint": "Resistor_SMD:R_0805_2012Metric",
+          "position": {
+            "x": 175,
+            "y": 40
+          }
+        },
+        {
+          "symbol": "Device:C",
+          "reference": "C1",
+          "value": "100nF",
+          "footprint": "Capacitor_SMD:C_0805_2012Metric",
+          "position": {
+            "x": 125,
+            "y": 40
+          }
+        },
+        {
+          "symbol": "Device:C",
+          "reference": "C2",
+          "value": "10nF",
+          "footprint": "Capacitor_SMD:C_0805_2012Metric",
+          "position": {
+            "x": 190,
+            "y": 40
+          }
+        },
+        {
+          "symbol": "Device:C",
+          "reference": "C3",
+          "value": "100nF",
+          "footprint": "Capacitor_SMD:C_0805_2012Metric",
+          "position": {
+            "x": 185,
+            "y": 70
+          }
+        },
+        {
+          "symbol": "Device:C",
+          "reference": "C4",
+          "value": "100nF",
+          "footprint": "Capacitor_SMD:C_0805_2012Metric",
+          "position": {
+            "x": 185,
+            "y": 110
+          }
+        },
+        {
+          "symbol": "Device:C",
+          "reference": "C5",
+          "value": "10uF",
+          "footprint": "Capacitor_SMD:C_1206_3216Metric",
+          "position": {
+            "x": 110,
+            "y": 120
+          }
+        },
+        {
+          "symbol": "Mechanical:MountingHole",
+          "reference": "H1",
+          "value": "M2",
+          "footprint": "MountingHole:MountingHole_2.2mm_M2",
+          "position": {
+            "x": 30,
+            "y": 180
+          }
+        },
+        {
+          "symbol": "Mechanical:MountingHole",
+          "reference": "H2",
+          "value": "M2",
+          "footprint": "MountingHole:MountingHole_2.2mm_M2",
+          "position": {
+            "x": 45,
+            "y": 180
+          }
+        },
+        {
+          "symbol": "Mechanical:MountingHole",
+          "reference": "H3",
+          "value": "M2",
+          "footprint": "MountingHole:MountingHole_2.2mm_M2",
+          "position": {
+            "x": 60,
+            "y": 180
+          }
+        },
+        {
+          "symbol": "Mechanical:MountingHole",
+          "reference": "H4",
+          "value": "M2",
+          "footprint": "MountingHole:MountingHole_2.2mm_M2",
+          "position": {
+            "x": 75,
+            "y": 180
+          }
+        },
+        {
+          "symbol": "power:PWR_FLAG",
+          "reference": "#FLG1",
+          "value": "PWR_FLAG",
+          "position": {
+            "x": 100,
+            "y": 150
+          }
+        },
+        {
+          "symbol": "power:PWR_FLAG",
+          "reference": "#FLG2",
+          "value": "PWR_FLAG",
+          "position": {
+            "x": 115,
+            "y": 150
+          }
+        },
+        {
+          "symbol": "power:PWR_FLAG",
+          "reference": "#FLG3",
+          "value": "PWR_FLAG",
+          "position": {
+            "x": 130,
+            "y": 150
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "batch_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "connections": {
+        "J1": {
+          "5": "HALL_ADC",
+          "13": "HX_SCK",
+          "14": "HX_DOUT",
+          "18": "+3V3",
+          "19": "GND",
+          "20": "GND"
+        },
+        "J2": {
+          "1": "+3V3",
+          "2": "GND",
+          "3": "+5V"
+        },
+        "U1": {
+          "1": "+3V3",
+          "2": "HALL_ONBOARD",
+          "3": "GND"
+        },
+        "U2": {
+          "1": "+3V3",
+          "3": "+3V3",
+          "4": "GND",
+          "5": "GND",
+          "7": "LC_SN",
+          "8": "LC_SP",
+          "9": "GND",
+          "10": "GND",
+          "11": "HX_SCK",
+          "12": "HX_DOUT",
+          "14": "GND",
+          "15": "+3V3",
+          "16": "+3V3"
+        },
+        "J3": {
+          "1": "+3V3",
+          "2": "HALL_EXT",
+          "3": "GND"
+        },
+        "J4": {
+          "1": "+3V3",
+          "2": "GND",
+          "3": "LC_SP",
+          "4": "LC_SN"
+        },
+        "J5": {
+          "1": "+3V3",
+          "2": "GND",
+          "3": "HALL_ADC",
+          "4": "HX_DOUT",
+          "5": "HX_SCK",
+          "6": "+5V",
+          "7": "GND"
+        },
+        "JP1": {
+          "1": "HALL_ONBOARD",
+          "2": "HALL_RAW",
+          "3": "HALL_EXT"
+        },
+        "R1": {
+          "1": "HALL_RAW",
+          "2": "HALL_ADC"
+        },
+        "C1": {
+          "1": "+3V3",
+          "2": "GND"
+        },
+        "C2": {
+          "1": "HALL_ADC",
+          "2": "GND"
+        },
+        "C3": {
+          "1": "+3V3",
+          "2": "GND"
+        },
+        "C4": {
+          "1": "+3V3",
+          "2": "GND"
+        },
+        "C5": {
+          "1": "+3V3",
+          "2": "GND"
+        },
+        "#FLG1": {
+          "1": "+3V3"
+        },
+        "#FLG2": {
+          "1": "GND"
+        },
+        "#FLG3": {
+          "1": "+5V"
+        }
+      },
+      "labelType": "global_label",
+      "stubLength": 2.54
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "J1",
+      "pinNumber": "1"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "J1",
+      "pinNumber": "2"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "J1",
+      "pinNumber": "3"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "J1",
+      "pinNumber": "4"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "J1",
+      "pinNumber": "6"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "J1",
+      "pinNumber": "7"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "J1",
+      "pinNumber": "8"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "J1",
+      "pinNumber": "9"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "J1",
+      "pinNumber": "10"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "J1",
+      "pinNumber": "11"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "J1",
+      "pinNumber": "12"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "J1",
+      "pinNumber": "15"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "J1",
+      "pinNumber": "16"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "J1",
+      "pinNumber": "17"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "J2",
+      "pinNumber": "4"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "J2",
+      "pinNumber": "5"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "J2",
+      "pinNumber": "6"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "J2",
+      "pinNumber": "7"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "J2",
+      "pinNumber": "8"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "J2",
+      "pinNumber": "9"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "J2",
+      "pinNumber": "10"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "J2",
+      "pinNumber": "11"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "J2",
+      "pinNumber": "12"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "J2",
+      "pinNumber": "13"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "J2",
+      "pinNumber": "14"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "J2",
+      "pinNumber": "15"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "J2",
+      "pinNumber": "16"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "J2",
+      "pinNumber": "17"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "J2",
+      "pinNumber": "18"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "J2",
+      "pinNumber": "19"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "J2",
+      "pinNumber": "20"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "J5",
+      "pinNumber": "8"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "U2",
+      "pinNumber": "2"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "U2",
+      "pinNumber": "6"
+    }
+  },
+  {
+    "name": "add_no_connect",
+    "arguments": {
+      "schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch",
+      "componentRef": "U2",
+      "pinNumber": "13"
+    }
+  },
+  {
+    "name": "save_project",
+    "arguments": {}
+  }
+]

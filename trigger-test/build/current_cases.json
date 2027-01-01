@@ -1,0 +1,38 @@
+{
+  "note": "Worst-case estimate 20 mA on +3V3 from Blue Pill USB (not measured). +5V is only brought out to J5; 50 mA assumed if an external board draws from that pin. 1 oz copper.",
+  "cases": [
+    {
+      "name": "3V3",
+      "net": "+3V3",
+      "ref": "J1.18",
+      "current": 0.02,
+      "terminals": {
+        "U1.1": -0.002,
+        "J3.1": -0.002,
+        "U2.3": -0.0015,
+        "J4.1": -0.0095,
+        "J5.1": -0.005
+      }
+    },
+    {
+      "name": "5V",
+      "net": "+5V",
+      "ref": "J2.3",
+      "current": 0.05,
+      "terminals": { "J5.6": -0.05 }
+    },
+    {
+      "name": "GND",
+      "net": "GND",
+      "ref": "J1.19",
+      "current": 0.02,
+      "terminals": {
+        "U1.3": 0.002,
+        "J3.3": 0.002,
+        "U2.5": 0.0015,
+        "J4.2": 0.0095,
+        "J5.2": 0.005
+      }
+    }
+  ]
+}

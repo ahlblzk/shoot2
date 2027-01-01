@@ -1,0 +1,12 @@
+[
+  {"name": "open_project", "arguments": {"filename": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_pro"}},
+  {"name": "edit_schematic_component", "arguments": {"schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch", "reference": "U1", "properties": {"MPN": "DRV5055A2QDBZR", "Manufacturer": "Texas Instruments", "Notes": "SOT-23 linear Hall, 3.3 V"}}},
+  {"name": "edit_schematic_component", "arguments": {"schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch", "reference": "U2", "properties": {"MPN": "HX711", "Manufacturer": "Avia Semiconductor", "Notes": "SOP-16, internal oscillator, RATE=1"}}},
+  {"name": "edit_schematic_component", "arguments": {"schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch", "reference": "J1", "properties": {"MPN": "PinSocket_1x20", "Manufacturer": "generic", "Notes": "Blue Pill left socket, USB end = pin 1"}}},
+  {"name": "edit_schematic_component", "arguments": {"schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch", "reference": "J2", "properties": {"MPN": "PinSocket_1x20", "Manufacturer": "generic", "Notes": "Blue Pill right socket, USB end = pin 1"}}},
+  {"name": "edit_schematic_component", "arguments": {"schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch", "reference": "J3", "properties": {"MPN": "PinHeader_1x03", "Manufacturer": "generic", "Notes": "remote Hall: 3V3 / HALL_EXT / GND"}}},
+  {"name": "edit_schematic_component", "arguments": {"schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch", "reference": "J4", "properties": {"MPN": "PinHeader_1x04", "Manufacturer": "generic", "Notes": "load cell E+ E- S+ S-"}}},
+  {"name": "edit_schematic_component", "arguments": {"schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch", "reference": "J5", "properties": {"MPN": "PinHeader_1x08", "Manufacturer": "generic", "Notes": "log / external ADC header"}}},
+  {"name": "edit_schematic_component", "arguments": {"schematicPath": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_sch", "reference": "JP1", "properties": {"MPN": "PinHeader_1x03", "Manufacturer": "generic", "Notes": "Hall select jumper"}}},
+  {"name": "save_project", "arguments": {}}
+]

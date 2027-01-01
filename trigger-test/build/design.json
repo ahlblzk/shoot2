@@ -1,0 +1,409 @@
+{
+  "nets": {
+    "HALL_ADC": [
+      "J1.5",
+      "J5.3",
+      "R1.2",
+      "C2.1"
+    ],
+    "HX_SCK": [
+      "J1.13",
+      "U2.11",
+      "J5.5"
+    ],
+    "HX_DOUT": [
+      "J1.14",
+      "U2.12",
+      "J5.4"
+    ],
+    "+3V3": [
+      "J1.18",
+      "J2.1",
+      "U1.1",
+      "U2.1",
+      "U2.3",
+      "U2.15",
+      "U2.16",
+      "J3.1",
+      "J4.1",
+      "J5.1",
+      "C1.1",
+      "C3.1",
+      "C4.1",
+      "C5.1",
+      "#FLG1.1"
+    ],
+    "GND": [
+      "J1.19",
+      "J1.20",
+      "J2.2",
+      "U1.3",
+      "U2.4",
+      "U2.5",
+      "U2.9",
+      "U2.10",
+      "U2.14",
+      "J3.3",
+      "J4.2",
+      "J5.2",
+      "J5.7",
+      "C1.2",
+      "C2.2",
+      "C3.2",
+      "C4.2",
+      "C5.2",
+      "#FLG2.1"
+    ],
+    "+5V": [
+      "J2.3",
+      "J5.6",
+      "#FLG3.1"
+    ],
+    "HALL_ONBOARD": [
+      "U1.2",
+      "JP1.1"
+    ],
+    "LC_SN": [
+      "U2.7",
+      "J4.4"
+    ],
+    "LC_SP": [
+      "U2.8",
+      "J4.3"
+    ],
+    "HALL_EXT": [
+      "J3.2",
+      "JP1.3"
+    ],
+    "HALL_RAW": [
+      "JP1.2",
+      "R1.1"
+    ]
+  },
+  "noConnects": [
+    {
+      "componentRef": "J1",
+      "pinName": "1"
+    },
+    {
+      "componentRef": "J1",
+      "pinName": "2"
+    },
+    {
+      "componentRef": "J1",
+      "pinName": "3"
+    },
+    {
+      "componentRef": "J1",
+      "pinName": "4"
+    },
+    {
+      "componentRef": "J1",
+      "pinName": "6"
+    },
+    {
+      "componentRef": "J1",
+      "pinName": "7"
+    },
+    {
+      "componentRef": "J1",
+      "pinName": "8"
+    },
+    {
+      "componentRef": "J1",
+      "pinName": "9"
+    },
+    {
+      "componentRef": "J1",
+      "pinName": "10"
+    },
+    {
+      "componentRef": "J1",
+      "pinName": "11"
+    },
+    {
+      "componentRef": "J1",
+      "pinName": "12"
+    },
+    {
+      "componentRef": "J1",
+      "pinName": "15"
+    },
+    {
+      "componentRef": "J1",
+      "pinName": "16"
+    },
+    {
+      "componentRef": "J1",
+      "pinName": "17"
+    },
+    {
+      "componentRef": "J2",
+      "pinName": "4"
+    },
+    {
+      "componentRef": "J2",
+      "pinName": "5"
+    },
+    {
+      "componentRef": "J2",
+      "pinName": "6"
+    },
+    {
+      "componentRef": "J2",
+      "pinName": "7"
+    },
+    {
+      "componentRef": "J2",
+      "pinName": "8"
+    },
+    {
+      "componentRef": "J2",
+      "pinName": "9"
+    },
+    {
+      "componentRef": "J2",
+      "pinName": "10"
+    },
+    {
+      "componentRef": "J2",
+      "pinName": "11"
+    },
+    {
+      "componentRef": "J2",
+      "pinName": "12"
+    },
+    {
+      "componentRef": "J2",
+      "pinName": "13"
+    },
+    {
+      "componentRef": "J2",
+      "pinName": "14"
+    },
+    {
+      "componentRef": "J2",
+      "pinName": "15"
+    },
+    {
+      "componentRef": "J2",
+      "pinName": "16"
+    },
+    {
+      "componentRef": "J2",
+      "pinName": "17"
+    },
+    {
+      "componentRef": "J2",
+      "pinName": "18"
+    },
+    {
+      "componentRef": "J2",
+      "pinName": "19"
+    },
+    {
+      "componentRef": "J2",
+      "pinName": "20"
+    },
+    {
+      "componentRef": "J5",
+      "pinName": "8"
+    },
+    {
+      "componentRef": "U2",
+      "pinName": "2"
+    },
+    {
+      "componentRef": "U2",
+      "pinName": "6"
+    },
+    {
+      "componentRef": "U2",
+      "pinName": "13"
+    }
+  ],
+  "pinmap": {
+    "J1": [
+      "VBAT",
+      "PC13",
+      "PC14",
+      "PC15",
+      "PA0",
+      "PA1",
+      "PA2",
+      "PA3",
+      "PA4",
+      "PA5",
+      "PA6",
+      "PA7",
+      "PB0",
+      "PB1",
+      "PB10",
+      "PB11",
+      "NRST",
+      "3V3",
+      "GND",
+      "GND"
+    ],
+    "J2": [
+      "3V3",
+      "GND",
+      "5V",
+      "PB9",
+      "PB8",
+      "PB7",
+      "PB6",
+      "PB5",
+      "PB4",
+      "PB3",
+      "PA15",
+      "PA12",
+      "PA11",
+      "PA10",
+      "PA9",
+      "PA8",
+      "PB15",
+      "PB14",
+      "PB13",
+      "PB12"
+    ],
+    "J5": [
+      "3V3",
+      "GND",
+      "HALL_ADC",
+      "HX_DOUT",
+      "HX_SCK",
+      "5V",
+      "GND",
+      "NC"
+    ]
+  },
+  "parts": [
+    {
+      "ref": "J1",
+      "value": "BP_LEFT",
+      "footprint": "Connector_PinSocket_2.54mm:PinSocket_1x20_P2.54mm_Vertical",
+      "symbol": "Connector_Generic:Conn_01x20"
+    },
+    {
+      "ref": "J2",
+      "value": "BP_RIGHT",
+      "footprint": "Connector_PinSocket_2.54mm:PinSocket_1x20_P2.54mm_Vertical",
+      "symbol": "Connector_Generic:Conn_01x20"
+    },
+    {
+      "ref": "U1",
+      "value": "DRV5055A2",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "symbol": "Sensor_Magnetic:DRV5055A2xDBZxQ1"
+    },
+    {
+      "ref": "U2",
+      "value": "HX711",
+      "footprint": "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm",
+      "symbol": "Analog_ADC:HX711"
+    },
+    {
+      "ref": "J3",
+      "value": "HALL_EXT",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "symbol": "Connector_Generic:Conn_01x03"
+    },
+    {
+      "ref": "J4",
+      "value": "LOADCELL",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+      "symbol": "Connector_Generic:Conn_01x04"
+    },
+    {
+      "ref": "J5",
+      "value": "LOG",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical",
+      "symbol": "Connector_Generic:Conn_01x08"
+    },
+    {
+      "ref": "JP1",
+      "value": "HALL_SEL",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "symbol": "Jumper:Jumper_3_Open"
+    },
+    {
+      "ref": "R1",
+      "value": "1k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "symbol": "Device:R"
+    },
+    {
+      "ref": "C1",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol": "Device:C"
+    },
+    {
+      "ref": "C2",
+      "value": "10nF",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol": "Device:C"
+    },
+    {
+      "ref": "C3",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol": "Device:C"
+    },
+    {
+      "ref": "C4",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "symbol": "Device:C"
+    },
+    {
+      "ref": "C5",
+      "value": "10uF",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric",
+      "symbol": "Device:C"
+    },
+    {
+      "ref": "H1",
+      "value": "M2",
+      "footprint": "MountingHole:MountingHole_2.2mm_M2",
+      "symbol": "Mechanical:MountingHole"
+    },
+    {
+      "ref": "H2",
+      "value": "M2",
+      "footprint": "MountingHole:MountingHole_2.2mm_M2",
+      "symbol": "Mechanical:MountingHole"
+    },
+    {
+      "ref": "H3",
+      "value": "M2",
+      "footprint": "MountingHole:MountingHole_2.2mm_M2",
+      "symbol": "Mechanical:MountingHole"
+    },
+    {
+      "ref": "H4",
+      "value": "M2",
+      "footprint": "MountingHole:MountingHole_2.2mm_M2",
+      "symbol": "Mechanical:MountingHole"
+    },
+    {
+      "ref": "#FLG1",
+      "value": "PWR_FLAG",
+      "footprint": "",
+      "symbol": "power:PWR_FLAG"
+    },
+    {
+      "ref": "#FLG2",
+      "value": "PWR_FLAG",
+      "footprint": "",
+      "symbol": "power:PWR_FLAG"
+    },
+    {
+      "ref": "#FLG3",
+      "value": "PWR_FLAG",
+      "footprint": "",
+      "symbol": "power:PWR_FLAG"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+ "board": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/trigger-test.kicad_pcb",
+ "oz": 1.0,
+ "grid_mm": 0.1,
+ "watch": 3.7,
+ "limit": 7.0,
+ "cases": [
+  {
+   "name": "3V3",
+   "net": "+3V3",
+   "current": 0.02,
+   "drop_mV": 1.77,
+   "loss_W": 0.0,
+   "max_A_per_mm": 0.07,
+   "area_watch_mm2": 0.0,
+   "area_limit_mm2": 0.0,
+   "worst": {
+    "layer": "B.Cu",
+    "x": 116.3,
+    "y": 141.4
+   },
+   "drops_mV": {
+    "U1.1": 1.62,
+    "J3.1": 1.61,
+    "U2.3": 1.13,
+    "J4.1": 1.77,
+    "J5.1": 0.81
+   },
+   "vias": 12,
+   "cg_iterations": 3769,
+   "seconds": 337.1,
+   "png": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/build/current_3V3.png"
+  },
+  {
+   "name": "5V",
+   "net": "+5V",
+   "current": 0.05,
+   "drop_mV": 3.3,
+   "loss_W": 0.0,
+   "max_A_per_mm": 0.19,
+   "area_watch_mm2": 0.0,
+   "area_limit_mm2": 0.0,
+   "worst": {
+    "layer": "F.Cu",
+    "x": 129.7,
+    "y": 150.0
+   },
+   "drops_mV": {
+    "J5.6": 3.3
+   },
+   "vias": 6,
+   "cg_iterations": 853,
+   "seconds": 76.0,
+   "png": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/build/current_5V.png"
+  },
+  {
+   "name": "GND",
+   "net": "GND",
+   "current": 0.02,
+   "drop_mV": 0.01,
+   "loss_W": 0.0,
+   "max_A_per_mm": 0.01,
+   "area_watch_mm2": 0.0,
+   "area_limit_mm2": 0.0,
+   "worst": {
+    "layer": "F.Cu",
+    "x": 113.0,
+    "y": 158.4
+   },
+   "drops_mV": {
+    "U1.3": 0.01,
+    "J3.3": 0.01,
+    "U2.5": 0.01,
+    "J4.2": 0.01,
+    "J5.2": 0.01
+   },
+   "vias": 48,
+   "cg_iterations": 7661,
+   "seconds": 687.5,
+   "png": "/Users/lzk/Documents/Liqingkeji/shoot2/trigger-test/build/current_GND.png"
+  }
+ ]
+}

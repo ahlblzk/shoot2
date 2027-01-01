@@ -1,0 +1,24 @@
+Drill report for trigger-test.kicad_pcb
+Created on 2026-12-31T17:59:03
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  B.Cu                      back
+
+
+Drill file 'trigger-test-PTH.drl' contains
+    plated through holes:
+    =============================================================
+    T1  0.300mm  0.0118"  (61 holes))
+    T2  1.000mm  0.0394"  (58 holes))
+
+    Total plated holes count 119
+
+
+Drill file 'trigger-test-NPTH.drl' contains
+    unplated through holes:
+    =============================================================
+    T1  2.200mm  0.0866"  (4 holes))
+
+    Total unplated holes count 4
